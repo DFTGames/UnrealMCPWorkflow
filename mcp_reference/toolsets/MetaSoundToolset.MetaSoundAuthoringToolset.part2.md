@@ -1,0 +1,6 @@
+# MetaSoundToolset.MetaSoundAuthoringToolset (part 2 of 2)
+
+- `SetBuildPage(builderName: string, page: string)`
+  Moves the builder to another page the asset carries. Every later edit lands there. Shared with...
+- `SetDefaults(builderName: string, defaults: [MetaSoundToolsetDefault])`
+  Sets default values on node pins and graph inputs. A node pin on a preset aborts the whole...

@@ -1,0 +1,51 @@
+# Secrets: never commit (EOS ids and client secret). See YASS-2026/08 Technical/EOS Setup.md.
+/DoNotCommit/
+/Config/**/*Secrets*
+!/Config/**/*Secrets*.template.ini
+
+# Unreal MCP reference dump (local only)
+/mcp_reference/_raw/
+
+# Unreal Engine build output and caches (regenerated), anchored to the project root
+/Binaries/
+/Intermediate/
+/DerivedDataCache/
+/Saved/
+/Content/Developers/
+/Plugins/*/Binaries/
+/Plugins/*/Intermediate/
+/Plugins/*/Saved/
+/Plugins/*/DerivedDataCache/
+
+# Packaged builds
+/Packaged/
+*.pak
+*.utoc
+*.ucas
+
+# Generated IDE solutions and settings (regenerate with Build.bat -ProjectFiles)
+/*.sln
+/*.slnx
+*.suo
+*.VC.db
+*.VC.opendb
+.vs/
+.idea/
+.vscode/
+
+# Obsidian vault (YASS-2026): per-device state, trash and plugin caches.
+# Shared settings (app, appearance, core-plugins, graph, templates, hotkeys) stay tracked.
+/YASS-2026/.obsidian/workspace.json
+/YASS-2026/.obsidian/workspace-mobile.json
+/YASS-2026/.obsidian/workspaces.json
+/YASS-2026/.obsidian/cache
+/YASS-2026/.obsidian/plugins/*/data.json
+/YASS-2026/.trash/
+
+# Local Claude Code settings
+.claude/settings.local.json
+
+# Blender backups and Python caches
+*.blend[0-9]*
+__pycache__/
+*.pyc

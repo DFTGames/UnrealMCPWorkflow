@@ -1,0 +1,6 @@
+# NiagaraToolsets.NiagaraToolset_System (part 3 of 3)
+
+- `SetStackInputData(stackInputRef: NiagaraExt_StackItemReference, inputData: NiagaraToolsetInstancedValue)`
+  Sets the value of a stack module input and returns the resulting stored value. Updates the...
+- `SetSystemData(system: ref<NiagaraSystem>, systemData: NiagaraExt_SystemData)`
+  Sets property values on a Niagara System. Applies new values to system-level properties based...

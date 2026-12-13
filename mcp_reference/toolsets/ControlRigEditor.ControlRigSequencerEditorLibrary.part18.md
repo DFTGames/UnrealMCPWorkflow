@@ -1,0 +1,16 @@
+# ControlRigEditor.ControlRigSequencerEditorLibrary (part 18 of 18)
+
+- `SpaceCompensateAll(inControlRig: ref<ControlRig>)`
+  Perform compensation for all spaces for the specified control rig
+- `TransformControlsAboutPivot(levelSequence: ref<LevelSequence>, controlRig: ref<ControlRig>, controlNames: [string], frames: [FrameNumber], delta: object, pivotObject: ControlRigSnapperSelection, pivotTransform: object, timeUnit?: EMovieSceneTimeUnit = "DisplayRate")`
+  Move, rotate or scale Control Rig controls about a pivot, keying them at each frame. At every...
+- `TransformControlsAboutPivotAsync(levelSequence: ref<LevelSequence>, controlRig: ref<ControlRig>, controlNames: [string], frames: [FrameNumber], delta: object, pivotObject: ControlRigSnapperSelection, pivotTransform: object, timeUnit?: EMovieSceneTimeUnit = "DisplayRate")`
+  TransformControlsAboutPivot as an async operation. See TransformControlsAboutPivot for the...
+- `TweenControlRig(levelSequence: ref<LevelSequence>, controlRig: ref<ControlRig>, tweenValue: float)`
+  Perform a Tween operation on the Control Rig's selected controls at the current Sequencer time
+- `UnlinkAnimSequence(binding: MovieSceneBindingProxy, animSequence: ref<AnimSequence>)`
+  Remove the link between a binding and one linked Anim Sequence, on both assets. Raises a...
+- `UpdateControlRigPoseAsset(poseAsset: ref<ControlRigPoseAsset>, controlRig: ref<ControlRig>, bUseAllControls?: bool = false)`
+  Replace a pose asset's pose with a Control Rig's current values, as the Pose Library's Update...
+- `ZeroTransforms(bSelectionOnly: bool, bIncludeChannels: bool)`
+  Reset Transforms to default values, usually zero values but which may not be zero if initial...
