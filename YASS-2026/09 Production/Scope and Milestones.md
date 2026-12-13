@@ -18,7 +18,7 @@ The Unity version reached the equivalent of M1 to M7 (its leaderboards with Unit
 
 | Milestone | Goal | Status |
 | --------- | ---- | ------ |
-| U0: Project setup | UE 5.9 project, the `YASS`, `YASSCore` and `YASSTests` modules, `L_Title` and `L_Level`, Enhanced Input, the camera and gameplay plane, the `Sources/` folder and its export settings | In progress: project, modules, targets, config, `Sources/` and the first spec done; maps, camera, input assets and export settings to do |
+| U0: Project setup | UE 5.9 project, the `YASS`, `YASSCore` and `YASSTests` modules, `L_Title` and `L_Level`, Enhanced Input, the camera and gameplay plane, the `Sources/` folder and its export settings | In progress: project, modules, targets, config, `Sources/` and the first spec done; FBX export settings found on the player ship; maps, camera and input assets to do |
 | Prototype | Ship movement and twin-stick or mouse firing, Dart and Weaver, splitting and solid meteors, pickups, HUD and game over; the player ship, Dart, Weaver and meteor models; engine exhaust | Not started |
 | M1: Level 1 slice | Wave system, Level 1 waves, Hive Carrier (model included), level-clear flow | Not started |
 | M2: Game flow | Title, difficulty select, pause, settings, credits, game over and sector clear screens, in CommonUI with the reused UI art | Not started |

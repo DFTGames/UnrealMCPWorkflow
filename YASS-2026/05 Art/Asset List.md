@@ -13,7 +13,7 @@ updated: 2026-12-13
 ## 3D models (made in Blender)
 | Asset | Reference (Unity) | Engine location | Status |
 | ----- | ----------------- | --------------- | ------ |
-| Player ship | `Sprites/Ships/PlayerShip.png` | `Meshes/Ships/SM_PlayerShip` | Not started |
+| Player ship | `Sprites/Ships/PlayerShip.png` | `Meshes/Ships/SM_PlayerShip` | First pass imported |
 | Dart, Weaver, Swarm drone, Gunship, Diver, Mine Layer, Frigate, Sniper | `Sprites/Ships/<Name>.png` | `Meshes/Ships/SM_<Name>` | Not started |
 | Hive Carrier, Rock Crusher, Sunforge, Frost Lancer, Dreadnought, Tempest, Singularity Engine, The Overmind | `Resources/Bosses/<Name>.png`; the Hive Carrier's core also `Sprites/Bosses/HiveCarrierCore.png` | `Meshes/Bosses/SM_<Name>` (loaded per fight) | Not started |
 | Splitting meteor (all sizes, scaled per size by the meteor data) | `Sprites/Hazards/MeteorSplitting.png` | `Meshes/Hazards/SM_MeteorSplitting` | Not started |
@@ -52,8 +52,10 @@ All engine paths are under `Content/YASS/`.
 - **Every model's source lives in `Sources/Blender/`**, in the folder matching its engine location (`Sources/Blender/Ships/PlayerShip.blend` for `Meshes/Ships/SM_PlayerShip`), with the exported FBX beside it. The `.blend` is the master copy: a model is changed there and exported again, never edited in the engine.
 - **Modelled at game size in metres** (one unit, [[Technical Design#Units and axes]]), so the world sizes below are the sizes in Blender, and the import needs no scaling.
 - **Facing:** a ship's nose points along the screen direction it flies: the player's to screen right (+X in the engine), every enemy's and boss's to screen left. The pivot is the centre of its collision shape on the gameplay plane.
+- **Made level:** a ship is modelled wings level, top up. Its display roll towards the camera is applied by the actor, not built into the model ([[Art Direction#Visual style]]); preview it in Blender by looking from about 30 degrees above the side.
 - **Names** are PascalCase without spaces or articles: `SM_RockCrusher`, `SM_Overmind`, `RockCrusher.blend`.
-- **Sockets** are empties, parented to the mesh object, named with the `SOCKET_` prefix, which the FBX import turns into mesh sockets named without it: `SOCKET_Exhaust`, `SOCKET_Muzzle`, and on bosses `SOCKET_Bay` for launches. Socket names are unique per mesh (and Blender's object names are unique anyway), so a model with several of one kind numbers them, `SOCKET_Exhaust_01`, `SOCKET_Exhaust_02`, and the code finds them by prefix.
+- **Pivot:** Blender's world origin is the model's pivot, so the centre of its collision shape is built there.
+- **Sockets** are empties in the model's collection, named with the `SOCKET_` prefix; the export parents them to the mesh, and the FBX import turns them into mesh sockets named without the prefix: `SOCKET_Exhaust`, `SOCKET_Muzzle`, and on bosses `SOCKET_Bay` for launches. Socket names are unique per mesh (and Blender's object names are unique anyway), so a model with several of one kind numbers them, `SOCKET_Exhaust_01`, `SOCKET_Exhaust_02`, and the code finds them by prefix.
 - **Materials** are flat colours and emissive panels, named `M_<Model>_<Part>`; the engine side uses one shared master material with instances, so the hit flash parameter exists on every hull.
 - The export settings and anything else a model's import needs are written in `Sources/README.md`, so a model exported later imports the same way.
 

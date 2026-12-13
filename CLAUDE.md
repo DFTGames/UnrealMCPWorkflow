@@ -56,7 +56,7 @@ Every gameplay model is made in Blender (through the Blender MCP server) from th
 - Every source file (C++, C#, Python) starts with `// Copyright DFT Games Studios. All Rights Reserved.` (`#` in Python).
 - Logging: `LogYASS` (declared in `YASS.h`).
 - Casing: `YASS` for modules, module files, namespaces, log categories and test paths (`YASSCore`, `YASS::Units`, `LogYASS`, `YASS.Core.Units`); `Yass` for type names and other files (`YassUnits.h`, `FYassUnitsSpec`, `UYassFlowSubsystem`).
-- Not a git repository yet. When one is made, create it at this folder (the project root), where `.gitignore` and `.gitattributes` live, and install Git LFS first: `.gitattributes` sends assets, models, images and audio to LFS, which is painful to retrofit after the first commit.
+- Git: the repository is public, `https://github.com/DFTGames/UnrealMCPWorkflow` (MIT), rooted at this folder. `.gitattributes` sends assets, models, images and audio to Git LFS. The editor locks loaded assets: read `C:\Users\pino\.claude\knowledge\unreal-editor-git.md` before any command that rewrites the working tree.
 
 <!-- BEGIN unreal-mcp-reference (generated; edits inside this block are overwritten) -->
 ## Unreal MCP (UE 5.9)

@@ -21,9 +21,9 @@ updated: 2026-12-13
   - [ ] Cel shaded, with a toon post-process or toon materials
   - [ ] Unlit flat colours and emissive panels, closest to the sprites
   - [ ] Other:
-- **Q:** Should ships bank (roll about their length) when they move up and down? The 3D models make it possible; the 2010 original and the Unity version had nothing like it.
-  - [ ] No: the tilt from aiming is the only rotation ([[Controls]])
-  - [ ] Yes, a small cosmetic roll that never touches the collision shape
+- **Q:** Should ships also bank (roll further about their length) when they move up and down? Every ship already has a fixed 30 degree display roll towards the camera ([[Art Direction#Visual style]]); this would add a moving roll on top of it. The 2010 original and the Unity version had nothing like it.
+  - [ ] No: the fixed display roll and the tilt from aiming are the only rotations ([[Controls]])
+  - [ ] Yes, a small cosmetic roll on top of the display roll that never touches the collision shape
   - [ ] Other:
 - **Q:** Where is the Windows build distributed?
   - [ ] Nowhere: it is a tutorial project, built but not published

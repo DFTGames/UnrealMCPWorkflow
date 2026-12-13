@@ -26,8 +26,11 @@ Where things live, one line each. Read this before searching the code; add what 
 - `Source/YASSTests/Private/YASSTestsModule.cpp`: module registration.
 
 ## Content and sources
-- `Content/`: no project content yet; everything goes under `Content/YASS/` (meshes, textures, audio, VFX and UI in the GDD's Asset List; data assets in its Technical Design, "Data").
-- `Sources/Blender/`: Blender masters and exported FBX; conventions in `Sources/README.md`.
+- `Content/`: everything goes under `Content/YASS/` (meshes, textures, audio, VFX and UI in the GDD's Asset List; data assets in its Technical Design, "Data").
+- `Content/YASS/Meshes/Ships/SM_PlayerShip` (sockets `Exhaust_01`, `Exhaust_02`, `Muzzle`) and its stand-in material instances `M_PlayerShip_*`.
+- `Sources/Blender/`: Blender masters and exported FBX; export settings in `Sources/README.md`.
+- `Sources/Blender/export_to_fbx.py`: `export_model(model, filepath)` (run inside Blender); usage in `Sources/README.md`, "FBX export settings".
+- `Sources/Blender/Ships/PlayerShip.blend`: collections `PlayerShip` and `_Preview`.
 
 ## Data flows
-_None yet._
+- Model to engine: `PlayerShip.blend` → `export_to_fbx.export_model` → `SM_PlayerShip.fbx` → `EditorToolset.StaticMeshToolset.ImportFile` (settings in `Sources/README.md`) → `/Game/YASS/Meshes/Ships/SM_PlayerShip`.

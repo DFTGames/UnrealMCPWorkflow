@@ -39,7 +39,7 @@ If the right stick is deflected while the trigger is held, the shot follows the 
 This is a side-scroller, so the ship fires **within a forward arc of 35 degrees either way**, never behind itself (free 360-degree aiming belongs to top-down games).
 - **Shots travel along the ship's nose:** the aim is clamped into the arc, and the ship's visible tilt is that same angle, so what the ship points at is what it hits.
 - **Aiming outside the arc** clamps to its edge; aiming behind is mirrored onto the forward half (up-and-back fires up-and-forward, straight back fires straight ahead).
-- The tilt is a rotation **within the gameplay plane** (about the depth axis). The visuals (the ship's mesh and its engine exhaust) ease into the tilt and back to level when firing stops. The collision shape never rotates.
+- The tilt is a rotation **within the gameplay plane** (about the depth axis), applied on top of the ship's fixed display roll ([[Art Direction#Visual style]]): the roll is about the mesh's own length, on the mesh, and the tilt turns the whole ship within the plane, so the nose still points where the shots go. The visuals (the ship's mesh and its engine exhaust) ease into the tilt and back to level when firing stops. The collision shape never rotates.
 - The level 5 spread fans +/-20 degrees around that direction, so its outer shots can sit outside the arc. _Provisional._
 
 ## Feel and responsiveness
